@@ -4,15 +4,17 @@
  *
  * Replace them with your own styles or remove the file completely.
 */
-body, .editor-styles-wrapper {
-  .wp-block-maxgruson-downloads-gallery:not(.block-editor-block-list__block), 
-  .wp-block-maxgruson-downloads-gallery .block-editor-block-list__layout {
-    display: flex;
-    gap: 1em;
-    flex-wrap: wrap;
+body,
+.editor-styles-wrapper {
 
-    .wp-block-maxgruson-downloads-gallery-item {
-      margin: 0;
-    }
-  }
+	.wp-block-maxgruson-downloads-gallery:not(.block-editor-block-list__block),
+	.wp-block-maxgruson-downloads-gallery .block-editor-block-list__layout {
+		display: flex;
+		gap: 1em;
+		flex-wrap: wrap;
+
+		.wp-block-maxgruson-downloads-gallery-item {
+			margin: 0;
+		}
+	}
 }

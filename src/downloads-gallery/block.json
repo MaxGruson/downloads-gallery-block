@@ -10,8 +10,8 @@
 	"example": {},
 	"supports": {
 		"html": false,
-    "align": ["full"],
-    "alignWide": false
+		"align": [ "full" ],
+		"alignWide": false
 	},
 	"textdomain": "downloads-gallery",
 	"editorScript": "file:./index.js",

@@ -4,11 +4,13 @@
  *
  * Replace them with your own styles or remove the file completely.
 */
-body, .editor-styles-wrapper {
-  .wp-block-maxgruson-downloads-gallery {
-    padding-left: 0;
-    list-style-type: none;
-    display: flex;
-    gap: 1em;
-  }
- }
+body,
+.editor-styles-wrapper {
+
+	.wp-block-maxgruson-downloads-gallery {
+		padding-left: 0;
+		list-style-type: none;
+		display: flex;
+		gap: 1em;
+	}
+}

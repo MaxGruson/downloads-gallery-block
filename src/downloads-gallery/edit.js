@@ -3,8 +3,6 @@
  *
  * @see https://developer.wordpress.org/block-editor/reference-guides/packages/packages-i18n/
  */
-import { __ } from '@wordpress/i18n';
-
 /**
  * React hook that is used to mark the block wrapper element.
  * It provides all the necessary props like the class name.
@@ -22,16 +20,18 @@ import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
  * @return {Element} Element to render.
  */
 export default function Edit() {
-  const ALLOWED_BLOCKS = [ 'maxgruson/downloads-gallery-item' ];
-  const TEMPLATE = [
-    [ 'maxgruson/downloads-gallery-item', {} ],
-  ];
+	const ALLOWED_BLOCKS = [ 'maxgruson/downloads-gallery-item' ];
+	const TEMPLATE = [ [ 'maxgruson/downloads-gallery-item', {} ] ];
 
 	return (
-    <>
-		<ul { ...useBlockProps() }>
-			<InnerBlocks allowedBlocks={ALLOWED_BLOCKS} template={TEMPLATE} orientation="horizontal" />
-		</ul>
-    </>
+		<>
+			<ul { ...useBlockProps() }>
+				<InnerBlocks
+					allowedBlocks={ ALLOWED_BLOCKS }
+					template={ TEMPLATE }
+					orientation="horizontal"
+				/>
+			</ul>
+		</>
 	);
 }

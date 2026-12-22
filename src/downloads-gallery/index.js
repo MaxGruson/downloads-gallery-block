@@ -31,5 +31,5 @@ registerBlockType( metadata.name, {
 	 * @see ./edit.js
 	 */
 	edit: Edit,
-  save: () => <InnerBlocks.Content />
+	save: () => <InnerBlocks.Content />,
 } );

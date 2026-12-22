@@ -15,18 +15,18 @@
 		"dl_title": {
 			"type": "string"
 		},
-    "dl_link": {
+		"dl_link": {
 			"type": "string"
 		},
-    "dl_id": {
-      "type": "integer"
-    },
+		"dl_id": {
+			"type": "integer"
+		},
 		"dl_button_text": {
 			"type": "string",
 			"default": "Downloaden"
 		}
 	},
-	"parent": [ "maxgruson/downloads-gallery"],
+	"parent": [ "maxgruson/downloads-gallery" ],
 	"textdomain": "downloads-gallery",
 	"editorScript": "file:./index.js",
 	"style": "file:./style-index.css",

@@ -1,6 +1,6 @@
 {
 	"name": "downloads-gallery",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"description": "Een blok om een galerij weer te geven van downloadknoppen.",
 	"author": "Max Gruson",
 	"license": "GPL-2.0-or-later",
@@ -15,9 +15,25 @@
 		"start": "wp-scripts start --webpack-copy-php"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^27.1.0"
+		"@wordpress/scripts": "^38.0.1"
 	},
 	"dependencies": {
-		"@wordpress/icons": "^9.41.0"
+		"@wordpress/block-editor": "^20.3.1",
+		"@wordpress/blocks": "^17.4.1",
+		"@wordpress/components": "^45.2.1",
+		"@wordpress/data": "^11.4.1",
+		"@wordpress/i18n": "^7.4.1",
+		"@wordpress/icons": "^9.49.0"
+	},
+	"overrides": {
+		"css-select": "7.0.0",
+		"css-what": "8.1.0",
+		"svgo": "4.1.0",
+		"js-yaml": "5.6.1",
+		"katex": "0.19.1",
+		"markdownlint": "0.42.2",
+		"markdownlint-cli": "0.50.1",
+		"minimatch": "11.0.21",
+		"smol-toml": "1.9.1"
 	}
 }
